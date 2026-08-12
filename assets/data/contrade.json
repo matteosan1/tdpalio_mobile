@@ -1,0 +1,240 @@
+[
+  {
+    "id": 0,
+    "nome": "Aquila",
+    "nomeCompleto": "Nobile Contrada dell'Aquila",
+    "popolo": 1500,
+    "denaro": 50000,
+    "vittorie": {
+      "luglio": 0,
+      "agosto": 0,
+      "straordinario": 0,
+      "cuffia": 0
+    },
+    "avversaria": 12
+  },
+  {
+    "id": 1,
+    "nome": "Bruco",
+    "nomeCompleto": "Nobile Contrada del Bruco",
+    "popolo": 1500,
+    "denaro": 50000,
+    "vittorie": {
+      "luglio": 0,
+      "agosto": 0,
+      "straordinario": 0,
+      "cuffia": 0
+    },
+    "avversaria": null
+  },
+  {
+    "id": 2,
+    "nome": "Chiocciola",
+    "nomeCompleto": "Contrada della Chiocciola",
+    "popolo": 1500,
+    "denaro": 50000,
+    "vittorie": {
+      "luglio": 0,
+      "agosto": 0,
+      "straordinario": 0,
+      "cuffia": 0
+    },
+    "avversaria": 14
+  },
+  {
+    "id": 3,
+    "nome": "Civetta",
+    "nomeCompleto": "Priora Contrada della Civetta",
+    "popolo": 1500,
+    "denaro": 50000,
+    "vittorie": {
+      "luglio": 0,
+      "agosto": 0,
+      "straordinario": 0,
+      "cuffia": 0
+    },
+    "avversaria": 7
+  },
+  {
+    "id": 4,
+    "nome": "Drago",
+    "nomeCompleto": "Contrada del Drago",
+    "popolo": 1500,
+    "denaro": 50000,
+    "vittorie": {
+      "luglio": 0,
+      "agosto": 0,
+      "straordinario": 0,
+      "cuffia": 0
+    },
+    "avversaria": null
+  },
+  {
+    "id": 5,
+    "nome": "Giraffa",
+    "nomeCompleto": "Imperiale Contrada della Giraffa",
+    "popolo": 1500,
+    "denaro": 50000,
+    "vittorie": {
+      "luglio": 0,
+      "agosto": 0,
+      "straordinario": 0,
+      "cuffia": 0
+    },
+    "avversaria": null
+  },
+  {
+    "id": 6,
+    "nome": "Istrice",
+    "nomeCompleto": "Contrada Sovrana dell'Istrice",
+    "popolo": 1500,
+    "denaro": 50000,
+    "vittorie": {
+      "luglio": 0,
+      "agosto": 0,
+      "straordinario": 0,
+      "cuffia": 0
+    },
+    "avversaria": 8
+  },
+  {
+    "id": 7,
+    "nome": "Leocorno",
+    "nomeCompleto": "Contrada del Leocorno",
+    "popolo": 1500,
+    "denaro": 50000,
+    "vittorie": {
+      "luglio": 0,
+      "agosto": 0,
+      "straordinario": 0,
+      "cuffia": 0
+    },
+    "avversaria": 3
+  },
+  {
+    "id": 8,
+    "nome": "Lupa",
+    "nomeCompleto": "Contrada della Lupa",
+    "popolo": 1500,
+    "denaro": 50000,
+    "vittorie": {
+      "luglio": 0,
+      "agosto": 0,
+      "straordinario": 0,
+      "cuffia": 0
+    },
+    "avversaria": 6
+  },
+  {
+    "id": 9,
+    "nome": "Nicchio",
+    "nomeCompleto": "Nobile Contrada del Nicchio",
+    "popolo": 1500,
+    "denaro": 50000,
+    "vittorie": {
+      "luglio": 0,
+      "agosto": 0,
+      "straordinario": 0,
+      "cuffia": 0
+    },
+    "avversaria": 16
+  },
+  {
+    "id": 10,
+    "nome": "Oca",
+    "nomeCompleto": "Nobile Contrada dell'Oca",
+    "popolo": 1500,
+    "denaro": 50000,
+    "vittorie": {
+      "luglio": 0,
+      "agosto": 0,
+      "straordinario": 0,
+      "cuffia": 0
+    },
+    "avversaria": 15
+  },
+  {
+    "id": 11,
+    "nome": "Onda",
+    "nomeCompleto": "Contrada Capitana dell'Onda",
+    "popolo": 1500,
+    "denaro": 50000,
+    "vittorie": {
+      "luglio": 0,
+      "agosto": 0,
+      "straordinario": 0,
+      "cuffia": 0
+    },
+    "avversaria": 15
+  },
+  {
+    "id": 12,
+    "nome": "Pantera",
+    "nomeCompleto": "Contrada della Pantera",
+    "popolo": 1500,
+    "denaro": 50000,
+    "vittorie": {
+      "luglio": 0,
+      "agosto": 0,
+      "straordinario": 0,
+      "cuffia": 0
+    },
+    "avversaria": 0
+  },
+  {
+    "id": 13,
+    "nome": "Selva",
+    "nomeCompleto": "Contrada della Selva",
+    "popolo": 1500,
+    "denaro": 50000,
+    "vittorie": {
+      "luglio": 0,
+      "agosto": 0,
+      "straordinario": 0,
+      "cuffia": 0
+    },
+    "avversaria": null
+  },
+  {
+    "id": 14,
+    "nome": "Tartuca",
+    "nomeCompleto": "Contrada della Tartuca",
+    "popolo": 1500,
+    "denaro": 50000,
+    "vittorie": {
+      "luglio": 0,
+      "agosto": 0,
+      "straordinario": 0,
+      "cuffia": 0
+    },
+    "avversaria": 2
+  },
+  {
+    "id": 15,
+    "nome": "Torre",
+    "nomeCompleto": "Contrada della Torre",
+    "popolo": 1200,
+    "denaro": 45000,
+    "vittorie": {
+      "luglio": 0,
+      "agosto": 0,
+      "straordinario": 0,
+      "cuffia": 0
+    },
+    "avversaria": 10
+  },
+    {
+    "id": 16,
+    "nome": "Montone",
+    "nomeCompleto": "Contrada di Valdimontone",
+    "popolo": 1200,
+    "denaro": 45000,
+    "vittorie": {
+      "luglio": 0,
+      "agosto": 0,
+      "straordinario": 0,
+      "cuffia": 0
+    },
+    "avversaria": 9
+  }
+]

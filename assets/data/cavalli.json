@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "nome": "Remorex",
+    "eta": 12,
+    "colore": "sauro",
+    "stats": {
+      "corsi": 8,
+      "vinti": 2,
+      "tratte": 10
+    }
+  }
+]
