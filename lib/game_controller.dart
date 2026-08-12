@@ -1,5 +1,5 @@
 import 'package:flutter/foundation.dart';
-import 'package:tdplaio/fase1_controller.dart';
+import 'fase1_controller.dart';
 import 'models.dart';
 import 'game_state.dart';
 
