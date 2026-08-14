@@ -1,5 +1,4 @@
 import 'dart:math';
-import 'package:flutter/foundation.dart';
 import 'models.dart';
 import 'game_state.dart';
 
@@ -22,7 +21,6 @@ class Fase1Controller {
   }
 
   void _inizializza() {
-    // 7 di diritto e 10 da estrarre
     contradeDiDiritto = state.tutteLeContrade.take(7).toList();
     final idsDiDiritto = contradeDiDiritto.map((c) => c.id).toSet();
     
@@ -30,7 +28,6 @@ class Fase1Controller {
         .where((c) => !idsDiDiritto.contains(c.id))
         .toList();
 
-    // Impostiamo già le 7 di diritto dentro lo stato globale
     state.contradeInPiazza = List.from(contradeDiDiritto);
   }
 
@@ -38,7 +35,7 @@ class Fase1Controller {
     if (inCorso || completata) return;
 
     inCorso = true;
-    onStateChanged(); // Notifica l'UI tramite il padre
+    onStateChanged();
 
     final random = Random();
     final urna = List<Contrada>.from(contradeDaEstrarre);

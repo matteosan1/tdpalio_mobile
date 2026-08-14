@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "nome": "Giovanni",
+    "soprannome": "Tittia",
+    "bravura": 9.5,
+    "rapporti": { "1": 9.0, "2": 3.0, "3": 8.5 }
+  },
+  {
+    "id": 2,
+    "nome": "Luigi",
+    "soprannome": "Bregdirect",
+    "bravura": 7.0,
+    "rapporti": { "1": 5.0, "2": 8.0, "3": 6.0 }
+  }
+]

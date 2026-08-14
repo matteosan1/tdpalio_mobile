@@ -1,5 +1,3 @@
-import 'dart:convert';
-
 class Giocatore {
   final String nome;
   int? contrada;
@@ -79,7 +77,7 @@ class Contrada {
       denaro: json['denaro'] as int? ?? 0,
       vittorie: json['vittorie'] != null
           ? Vittorie.fromJson(json['vittorie'] as Map<String, dynamic>)
-          : const Vittorie(),,
+          : const Vittorie(),
     );
   }
 
@@ -142,8 +140,10 @@ class Cavallo {
   final int eta;
   final ColoreCavallo colore;
   final StatistichePersonali stats;
-  final double velocita;
-  final double reattivita;
+  final int scatto;
+  final int resistenza;
+  final int velocita;
+  final int precisione;
 
   const Cavallo({
     required this.id,
@@ -151,8 +151,10 @@ class Cavallo {
     required this.eta,
     required this.colore,
     required this.stats,
+    required this.scatto,
+    required this.resistenza,
     required this.velocita,
-    required this.reattivita,
+    required this.precisione,
   });
 
   factory Cavallo.fromJson(Map<String, dynamic> json) {
@@ -162,8 +164,10 @@ class Cavallo {
       eta: json['eta'] as int,
       colore: ColoreCavallo.fromString(json['colore'] as String),
       stats: StatistichePersonali.fromJson(json['stats'] as Map<String, dynamic>),
-      velocita: json['velocita'] as double,
-      reattivita: json['reattivita'] as double,
+      scatto: json['scatto'] as int,
+      resistenza: json['resistenza'] as int,
+      velocita: json['velocita'] as int,
+      precisione: json['prontezza'] as int,
     );
   }
 
@@ -174,9 +178,15 @@ class Cavallo {
       'eta': eta,
       'colore': colore.name,
       'stats': stats.toJson(),
+      'scatto': scatto,
+      'resistenza': resistenza,
       'velocita': velocita,
-      'reattivita': reattivita,
+      'precisione': precisione,
     };
+  }
+
+  double B() {
+    return 0.35*scatto + 0.3*velocita + 0.20*resistenza + 0.15*precisione;
   }
 }
 
@@ -186,18 +196,22 @@ class Fantino {
   final String soprannome;
   final int eta;
   final StatistichePersonali stats;
-  final double abilitaMossa; // Valore da 1 a 10
-  final double abilitaGuida; // Valore da 1 a 10
+  final int prontezza;
+  final int bravura;
+  final int cattiveria;
+  List<int> rapporti;
 
-  const Fantino({
+  Fantino({
     required this.id,
     required this.nome,
     required this.soprannome,
     required this.eta,
     required this.stats,
-    required this.abilitaGuida,
-    required this.abilitaMossa,
-  });
+    required this.prontezza,
+    required this.bravura,
+    required this.cattiveria,
+    List<int>? rapporti,
+  }) : rapporti = rapporti ?? List.filled(17, 6);
 
   String get nomeCompletoFormatted =>
       soprannome.isNotEmpty ? '$nome detto "$soprannome"' : nome;
@@ -209,8 +223,9 @@ class Fantino {
       soprannome: json['soprannome'] as String,
       eta: json['eta'] as int,
       stats: StatistichePersonali.fromJson(json['stats'] as Map<String, dynamic>),
-      abilitaGuida: json['abilitaGuida'] as double,
-      abilitaMossa: json['abilitaMossa'] as double,
+      prontezza: json['prontezza'] as int,
+      cattiveria: json['cattiveria'] as int,
+      bravura: json['bravura'] as int,
     );
   }
 
@@ -221,9 +236,14 @@ class Fantino {
       'soprannome': soprannome,
       'eta': eta,
       'stats': stats.toJson(),
-      'etabilitaGuidaa': abilitaGuida,
-      'abilitaMossa': abilitaMossa,
+      'prontezza': prontezza,
+      'cattiveria': cattiveria,
+      'bravura': bravura,
     };
+  }
+
+  double B() {
+    return 0.35*prontezza + 0.45*bravura + 0.2*cattiveria;
   }
 }
 
